@@ -1,0 +1,25 @@
+# ─────────────────────────────────────────────────
+#  VisionAI Pro — Python Dependencies
+#  DecodeLabs AI Industrial Training Kit | Project 4
+# ─────────────────────────────────────────────────
+
+# Core
+opencv-python-headless>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# OCR
+pytesseract>=0.3.10
+
+# Deep Learning (object detection via cv2.dnn - already included in opencv)
+# MobileNet-SSD uses OpenCV's built-in DNN module, no extra install needed
+
+# Data
+pandas>=2.0.0
+
+# Web app
+streamlit>=1.35.0
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.66.0
